@@ -21,3 +21,12 @@ margin-top: 20px;
     margin-right: 20px;
     cursor: pointer;
 }
+
+.navbar ul li {
+    list-style-type: none;
+    margin: 0 20px;
+    display: inline-block;
+    font-family: 'Lucida Sans';
+    position: relative;
+
+}
