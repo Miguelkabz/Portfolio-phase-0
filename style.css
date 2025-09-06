@@ -44,3 +44,16 @@ body {
   background-attachment: fixed;
   color: white;
 }
+ 
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: color 0.3s ease;  
+    text-transform: uppercase;
+}
+ 
+.navbar ul li a:hover {
+    color: #00bfff;
+}
