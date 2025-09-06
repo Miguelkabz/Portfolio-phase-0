@@ -1,9 +1,4 @@
-footer {
 
-text-align: center;
-padding: 10px;
-margin-top: 20px;
-}
 
 .navbar {
     width: 85%;
@@ -42,7 +37,6 @@ body {
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
-  color: white;
 }
  
 .navbar ul li a {
@@ -56,4 +50,16 @@ body {
  
 .navbar ul li a:hover {
     color: #00bfff;
+}
+ 
+.content {
+    text-align: center;
+    padding: 50px 20px;
+    font-family: 'Arial', sans-serif;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
 }
